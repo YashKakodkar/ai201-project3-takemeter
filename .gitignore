@@ -1,0 +1,20 @@
+# Secrets — NEVER commit your Groq API key
+.env
+*.env
+secrets.json
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# Local scratch / model artifacts (the fine-tuned model is large; keep it out of git)
+results/checkpoint-*/
+*.bin
+*.safetensors
+model/
